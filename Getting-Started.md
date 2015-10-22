@@ -24,3 +24,11 @@ Once the server is created, carry out the following steps:
     `$ ./secure.sh <non-root username>`
 
 3. Log out and log back in as the non-root user.
+
+## 2. Setting up the project environment
+
+1. Run `sudo apt-get install screen python3 python3-pip python-virtualenv` to install dependencies.
+2. Clone the project with `git clone git@github.com:tweetcity/cs373-idb.git`. Make sure to generate and add an ssh key to Github!
+3. Navigate to the project directory: `cd cs373-idb`.
+4. Set-up a python virtual environment with `virtualenv my-venv` followed by `source my-venv/bin/activate`.
+5. Run `pip3 install flask` to install the flask web framework for Python 3.4.
