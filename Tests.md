@@ -24,3 +24,4 @@ Unit tests for our models can be found in [tests.py](https://github.com/tweetcit
 * delete  
 
 # Possible features in the future
+Once we implement the API, we will be adding test cases to check the functionality and robustness of our API calls. Furthermore, we will have test cases that check the front-end part of the website. Our ultimate goal is to run the tests on demand (and execute them on the server) whenever a user visits the tweetcity.me/tests webpage.
