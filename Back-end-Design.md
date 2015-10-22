@@ -36,3 +36,24 @@ You can get all locations or just an individual one.
 
 ###UML Diagram
 ![](http://yuml.me/19fd2fbf)
+
+###SQLAlchemy
+####Tweets
+    class Tweet(Base):
+	
+        __tablename__ = 'tweet'
+        id = Column(Integer, primary_key=True)
+        # Check length of this field
+        twitter_tweet_id = Column(String(50))
+        text = Column(String(140))
+        user = Column(String(80))
+        url = Column(String(80), unique=True)
+        date_time = Column(DateTime)
+        longitude = Column(Float)
+        latitude = Column(Float)
+	
+        # foreign key for one-to-many relationship with Location.
+        # backref so locations can access tweets associated with them.
+        location_id = Column(Integer, ForeignKey('location.id'))
+        location = relationship("Location", backref=backref("tweets", lazy='dynamic'))
+    
