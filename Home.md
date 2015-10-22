@@ -1,5 +1,7 @@
 Welcome to the Tweet City cs373-idb wiki!
-We are the Twitter Miners  
+We are the Twitter Miners
+
+
 Members:
 - Ka Hei Chan
 - Fahad Khokhar
