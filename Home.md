@@ -1,3 +1,3 @@
 Welcome to the Tweet City cs373-idb wiki!
 
-![](https://imgflip.com/i/syj5f)
+![](http://www.cs.utexas.edu/~kc32393/doge.jpg)
