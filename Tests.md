@@ -22,3 +22,5 @@ Unit tests for our models can be found in [tests.py](https://github.com/tweetcit
 * readability  
 * attribute readability  
 * delete  
+
+## Possible features in the future
