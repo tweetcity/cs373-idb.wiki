@@ -11,4 +11,4 @@ The internet has millions of tweets flow around every seconds, but we want to ge
 
 3. Analyze data from tweets. Hashtag is a good way to collect unified data, we can then analyze the data to find interesting result about weather/mood/live events in a particular cities/area.
 
-4. Emoji. [The Hook'em emoji](http://www.burntorangenation.com/2015/10/21/9586618/apple-ios-9-1-update-includes-hook-em-emoji) Emoji and Hashtag are two important parts of a tweet, we can find which city has the most emoji and which city uses most happy emoji.
+4. Emoji. [The Hook'em emoji](http://www.burntorangenation.com/2015/10/21/9586618/apple-ios-9-1-update-includes-hook-em-emoji). Emoji and Hashtag are two important parts of a tweet. Using our website, you can find more about the usage of a certain emoji for any city. Perhaps also find out what was the most used emoji in a particular city. What makes this feature all the more attractive is that Twitter's own search bar does not allow users to search via emojis, but our website definitely can. 
