@@ -39,6 +39,7 @@ You can get all locations or just an individual one.
 
 ###SQLAlchemy
 ####Tweets
+The Tweet model stores the content, creator, and metadata of tweets mined from Twitter. 
     class Tweet(Base):
 	
         __tablename__ = 'tweet'
@@ -56,7 +57,12 @@ You can get all locations or just an individual one.
         # backref so locations can access tweets associated with them.
         location_id = Column(Integer, ForeignKey('location.id'))
         location = relationship("Location", backref=backref("tweets", lazy='dynamic'))
-    
+'twitter_tweet_id' is the id given by Twitter for a tweet. 'id' is the id for the tweet in our database.
+'location_id' is the id (foreign key) of the Location where the tweet was tweeted. 
+	
+Tweet has a many-to-many relationship with Hashtag. It also has a one-to-many relationship with Location (one Location to many Tweets).
+	
+The relationship with Location includes a backref so that Locations have access to tweets associated with them.
 ####Hashtags
     class Hashtag(Base):
 	
