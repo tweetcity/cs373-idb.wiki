@@ -32,3 +32,12 @@ Once the server is created, carry out the following steps:
 3. Navigate to the project directory: `cd cs373-idb`.
 4. Set-up a python virtual environment with `virtualenv my-venv` followed by `source my-venv/bin/activate`.
 5. Run `pip3 install flask` to install the flask web framework for Python 3.4.
+
+## 3. Registering a domain name
+
+1. Go to [Namecheap](https://www.namecheap.com/) and search for a domain name that you want.
+2. Buy the domain name and from the Dashboard you click on the `Manage` button.
+3. Navigate to `Advanced DNS` and then find `Host Records` and click on the `Manage` button
+4. Delete the two default A records and click on 'Add Record'
+5. Choose `A record` and then fill out the form.
+6. Host should be either `@` or `www` and the IP address should be the address of your Rackspace server.
