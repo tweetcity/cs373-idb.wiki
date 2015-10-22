@@ -15,11 +15,12 @@ Technically, we should be able to host this website on any server that has pytho
 Once the server is created, carry out the following steps:
 
 1. Log into the server with ssh -i .ssh/id_rsa root@my.server.ipv4.address.
-2. Run the following commands to secure the server:
-` wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh`
+2. Run the following commands to secure the server: 
 
-` chmod u+x secure.sh`
+` _wget https://raw.githubusercontent.com/everett-toews/rackspace-developer-doubleplusgood/gh-pages/scripts/secure.sh`
 
-` ./secure.sh <non-root username>`
+` _chmod u+x secure.sh`
+
+` _./secure.sh <non-root username>`
 
 3. Log out and log back in as the non-root user.
