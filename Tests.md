@@ -1,20 +1,20 @@
-unit tests of the models
+## unit tests of the models
 
-1. Setting up the databas
+### Setting up the database
 
-2. Tweet models  
+### Tweet models  
 * writability  
 * readability  
 * attribute readability  
 * delete  
 
-3. Hashtags models  
+### Hashtags models  
 * writability  
 * readability  
 * attribute readability  
 * delete  
 
-4. Locations models  
+### Locations models  
 * writability  
 * readability  
 * attribute readability  
