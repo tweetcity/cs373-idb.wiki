@@ -1,5 +1,5 @@
 # What is the problem?  
-We are smart college students that will graduate soon and we need to get a job, but it's hard to get a decent job without outstanding qualification even if we are in UT, so we decide to take the Software Engineering class to get our hands on some latest tools using in the industry.
+We are smart college students that will graduate soon and we need to get a job, but it's hard to get a decent job without outstanding qualification even if we are in UT, so we decided to take the Software Engineering class to get our hands on some latest tools being used in the industry.
 
 Cough...  
 The internet has millions of tweets flow around every seconds, but we want to get some customized and useful data from this tweets ocean. One of the problem is that Twitter has an API that requires authentication, which creates extra barrier for us to achieve our goal. Also since there are new tweets coming out every moments, we are actually mining non-static data here, which require extra caution to parse data.
