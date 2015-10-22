@@ -1,6 +1,8 @@
 ## unit tests of the models
 
 ### Setting up the database
+* connectivity
+* disconnectivity
 
 ### Tweet models  
 * writability  
