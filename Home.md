@@ -8,6 +8,7 @@ Fahad Khokhar
 Kevin Roesner  
 Nick Kasprzak  
 Cassie Schwendiman  
+
 This is our first project called Tweet City
 
 ![](http://www.cs.utexas.edu/~kc32393/doge.jpg)
