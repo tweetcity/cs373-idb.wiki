@@ -1,6 +1,6 @@
 unit tests of the models
 
-1. Setting up the database
+1. Setting up the databas
 
 2. Tweet models  
 * writability  
