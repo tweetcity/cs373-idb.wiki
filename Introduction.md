@@ -1,0 +1,14 @@
+# What is the problem?  
+We are smart college students that will graduate soon and we need to get a job, but it's hard to get a decent job without outstanding qualification even if we are in UT, so we decide to take the Software Engineering class to get our hands on some latest tools using in the industry.
+
+Cough...  
+The internet has millions of tweets flow around every seconds, but we want to get some customized and useful data from this tweets ocean. One of the problem is that Twitter has an API that requires authentication, which creates extra barrier for us to achieve our goal. Also since there are new tweets coming out every moments, we are actually mining non-static data here, which require extra caution to parse data.
+
+# What are the use cases?
+1. Resume. This project can absolutely be a star in our resume. It requires teamwork, full stack knowledge and many different trendy tools. We will encounter problems and use them as example to show recruiters how good we are in solving coding/collaboration problem.
+
+2. GPA. This is related to 1, because making this project to work can boost our GPA which eventually help us to get a decent job.
+
+3. Analyze data from tweets. Hashtag is a good way to collect unified data, we can then analyze the data to find interesting result about weather/mood/live events in a particular cities/area.
+
+4. Emoji. [The Hook'em emoji](http://www.burntorangenation.com/2015/10/21/9586618/apple-ios-9-1-update-includes-hook-em-emoji) Emoji and Hashtag are two important parts of a tweet, we can find which city has the most emoji and which city uses most happy emoji.
