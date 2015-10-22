@@ -66,3 +66,14 @@ You can get all locations or just an individual one.
         url = Column(String(80), unique=True)
 
         tweets = relationship("Tweet", secondary=hashtag_tweet_table, backref="hashtag")
+
+####Locations
+    class Location(Base):
+	
+        __tablename__ = 'city'
+        id = Column(Integer, primary_key=True)
+        city = Column(String(80))
+        state = Column(String(80))
+        country = Column(String(80))
+
+        hashtags = relationship("Hashtag", secondary=hashtag_location_table, backref="city")
