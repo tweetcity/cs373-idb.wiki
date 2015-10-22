@@ -32,6 +32,7 @@ You can get all locations or just an individual one.
     `\location\{location_id} [GET]` This request returns the information of an individual location found by it's unique location id.
 
 
-# DB models
+# DB Models
 
+###UML Diagram
 ![](http://yuml.me/19fd2fbf)
