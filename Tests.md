@@ -1,4 +1,5 @@
 ## unit tests of the models
+Unit tests for our models can be found in tests.py. These tests utilize Python's unittest framework, which enables us to write automated tests in an object oriented way. Since the database is not live yet, our models cannot be tested currently.
 
 ### Setting up the database
 * connectivity
