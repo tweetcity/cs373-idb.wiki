@@ -64,6 +64,7 @@ Tweet has a many-to-many relationship with Hashtag. It also has a one-to-many re
 	
 The relationship with Location includes a backref so that Locations have access to tweets associated with them.
 ####Hashtags
+The Hashtag model stores individual, unique hashtags (two hashtags that are identical but different in capitalization are not considered unique). 
     class Hashtag(Base):
 	
         __tablename__ = 'hashtag'
@@ -72,8 +73,9 @@ The relationship with Location includes a backref so that Locations have access 
         url = Column(String(80), unique=True)
 
         tweets = relationship("Tweet", secondary=hashtag_tweet_table, backref="hashtag")
-
+Hashtag has a many-to-many relationship with both Tweet and Location.
 ####Locations
+The Locations model stores the cities (and with them their states or countries) from which we have gathered individual tweets.
     class Location(Base):
 	
         __tablename__ = 'city'
@@ -83,3 +85,4 @@ The relationship with Location includes a backref so that Locations have access 
         country = Column(String(80))
 
         hashtags = relationship("Hashtag", secondary=hashtag_location_table, backref="city")
+Location has a many-to-many relationship with Hashtag. It also has a one-to-many relationship with Tweet (one Location to many Tweets).
