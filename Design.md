@@ -34,4 +34,4 @@ You can get all locations or just an individual one.
 
 # DB models
 
-Do we have a picture for our DB models?
+![](http://yuml.me/189576ef)
