@@ -57,3 +57,12 @@ You can get all locations or just an individual one.
         location_id = Column(Integer, ForeignKey('location.id'))
         location = relationship("Location", backref=backref("tweets", lazy='dynamic'))
     
+####Hashtags
+    class Hashtag(Base):
+	
+        __tablename__ = 'hashtag'
+        id = Column(Integer, primary_key=True)
+        text = Column(String(140), unique=True)
+        url = Column(String(80), unique=True)
+
+        tweets = relationship("Tweet", secondary=hashtag_tweet_table, backref="hashtag")
