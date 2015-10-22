@@ -40,6 +40,7 @@ You can get all locations or just an individual one.
 ###SQLAlchemy
 ####Tweets
 The Tweet model stores the content, creator, and metadata of tweets mined from Twitter. 
+    
     class Tweet(Base):
 	
         __tablename__ = 'tweet'
@@ -65,6 +66,7 @@ Tweet has a many-to-many relationship with Hashtag. It also has a one-to-many re
 The relationship with Location includes a backref so that Locations have access to tweets associated with them.
 ####Hashtags
 The Hashtag model stores individual, unique hashtags (two hashtags that are identical but different in capitalization are not considered unique). 
+    
     class Hashtag(Base):
 	
         __tablename__ = 'hashtag'
@@ -76,6 +78,7 @@ The Hashtag model stores individual, unique hashtags (two hashtags that are iden
 Hashtag has a many-to-many relationship with both Tweet and Location.
 ####Locations
 The Locations model stores the cities (and with them their states or countries) from which we have gathered individual tweets.
+    
     class Location(Base):
 	
         __tablename__ = 'city'
