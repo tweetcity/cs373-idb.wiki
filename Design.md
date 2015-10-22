@@ -34,4 +34,4 @@ You can get all locations or just an individual one.
 
 # DB models
 
-![](http://yuml.me/189576ef)
+![](http://yuml.me/19fd2fbf)
