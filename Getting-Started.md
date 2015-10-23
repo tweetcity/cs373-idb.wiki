@@ -43,23 +43,24 @@ Once the server is created, carry out the following steps:
 [Flask's guide to setting up apache.](http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/) Unfortunately, Flask doesn't officially support python3 yet, so we had to figure some of this out on our own.
 
 1. Create a directory /var/www/cs373-idb and clone your repository here.
-2. Apache should already be installed run `apt-get install libapache2-mod-wsgi` and activate the module with `sudo a2enmod mod-wsgi`. This is how apache knows it's looking at a Flask application.
-3. Create a .wsgi file in your /var/www/cs373-idb directory (NOT THE GIT REPO). The import is done this way because we foolishly named our app with a dash. We are also using __init__.py instead of app.py.
+2. Install your dependencies within your repo like in step 1. Don't run the server however.
+3. Apache should already be installed run `apt-get install libapache2-mod-wsgi` and activate the module with `sudo a2enmod mod-wsgi`. This is how apache knows it's looking at a Flask application.
+4. Create a .wsgi file in your /var/www/cs373-idb directory (NOT THE GIT REPO). The import is done this way because we foolishly named our app with a dash. We are also using __init__.py instead of app.py.
+```Python
+import sys
+import logging
+import importlib
+logging.basicConfig(stream=sys.stderr)
+sys.path.insert(0,"/var/www/cs373-idb")
 
-    import sys
-    import logging
-    import importlib
-    logging.basicConfig(stream=sys.stderr)
-    sys.path.insert(0,"/var/www/cs373-idb")
-    
-    _app = __import__('cs373-idb')
-    application = _app.app
-    application.secret_key = 'Add your secret key'`
-
-4. Go to /etc/apache2/sites-available and create a file cs373-idb.conf 
-
-    WSGIPythonPath /var/www/cs373-idb:/usr/local/lib/python3.4/dist-packages
-    <VirtualHost *:80>
+_app = __import__('cs373-idb')
+application = _app.app
+application.secret_key = 'Add your secret key'
+```
+5. Go to /etc/apache2/sites-available and create a file cs373-idb.conf 
+```ApacheConf
+WSGIPythonPath /var/www/cs373-idb:/usr/local/lib/python3.4/dist-packages
+<VirtualHost *:80>
 		ServerName <your_domain_name>
 		ServerAdmin <your_email>
 		WSGIScriptAlias / /var/www/cs373-idb/cs373-idb.wsgi
@@ -75,9 +76,9 @@ Once the server is created, carry out the following steps:
 		ErrorLog ${APACHE_LOG_DIR}/error.log
 		LogLevel warn
 		CustomLog ${APACHE_LOG_DIR}/access.log combined
-    </VirtualHost>
-
-5. Enable your new site with `sudo a2ensite cs372-idb`, delete the default site with `sudo a2dissite default`, and restart apache with `sudo service apache2 restart`
+</VirtualHost>
+```
+6. Enable your new site with `sudo a2ensite cs372-idb`, delete the default site with `sudo a2dissite default`, and restart apache with `sudo service apache2 restart`
 
 ## 4. Registering a domain name
 
