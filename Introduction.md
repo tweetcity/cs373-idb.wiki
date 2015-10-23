@@ -4,12 +4,12 @@ We are smart college students that will graduate soon and we need to get a job, 
 Cough...  
 The internet has millions of tweets flow around every seconds, but we want to get some customized and useful data from this tweets ocean. One of the problem is that Twitter has an API that requires authentication, which creates extra barrier for us to achieve our goal. Also since there are new tweets coming out every moments, we are actually mining non-static data here, which require extra caution to parse data.
 
-Analyzing Tweets and other social media data is a very trendy things right now. Many PR department and researchers want natural language processing to help them achieve their goal. But it is hard to utilize information on the internet because there are too many of them. We hope to use this opportunity to gain experience and maybe help others in the future.
+Analyzing Tweets and other social media data is a very trendy things right now. Many PR department and researchers want natural language processing to help them achieve their goal. Some company even starts to hire social media analyst to help their PR and marketing team. But it is hard to utilize information on the internet because there are too many of them. We hope to use this opportunity to gain experience and maybe help others in the future.
 
 # What are the use cases?
 1. Resume. This project can absolutely be a star in our resume. It requires teamwork, full stack knowledge and many different trendy tools. We will encounter problems and use them as example to show recruiters how good we are in solving coding/collaboration problem.
 
-2. GPA. This is related to 1, because making this project to work can boost our GPA which eventually help us to get a decent job.
+2. GPA. This is related to resume because making this project to work can boost our GPA which eventually help us to get a decent job.
 
 3. Analyze data from tweets. Hashtag is a good way to collect unified data, we can then analyze the data to find interesting result about weather/mood/live events in a particular cities/area.
 
