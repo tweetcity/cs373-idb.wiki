@@ -1,4 +1,4 @@
-## Welcome to the **Tweet City** cs373-idb wiki!  
+## Welcome to the **Tweet City** cs373-idb wiki!  :+1:
 ### **Group name:** Twitter Miners
 
 
