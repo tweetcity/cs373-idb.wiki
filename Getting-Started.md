@@ -43,7 +43,7 @@ Once the server is created, carry out the following steps:
 [Flask's guide to setting up apache.](http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/) Unfortunately, Flask doesn't officially support python3 yet, so we had to figure some of this out on our own.
 
 1. Create a directory /var/www/cs373-idb and clone your repository here.
-2. You should not need to run a virtual environment for your rackspace server. Install all of the dependencies from step 1, but don't do it with an virtual environment and sudo install them. 
+2. You should not need to run a virtual environment for your rackspace server. Install all of the dependencies from step 1, but don't do it with an virtual environment and sudo install them. Don't run the server using python3 like we did for the development environment.
 3. Apache should already be installed run `apt-get install libapache2-mod-wsgi` and activate the module with `sudo a2enmod mod-wsgi`. This is how apache knows it's looking at a Flask application.
 4. Create a .wsgi file in your /var/www/cs373-idb directory (NOT THE GIT REPO). The import is done this way because we foolishly named our app with a dash. We are also using __init__.py instead of app.py.
 ```Python
