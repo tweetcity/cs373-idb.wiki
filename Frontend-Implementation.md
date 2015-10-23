@@ -18,3 +18,7 @@ To give the app a consistent look, we included Bootstrap and used the built in c
 ## Embedded Media
 
 We also added a couple of embedded features to our app, Google Maps and Tweets. To do this we needed to load the javascript apis in our index.html. (See [Google Maps](https://developers.google.com/maps/documentation/javascript/tutorial) and [Twitter](https://dev.twitter.com/web/javascript/loading)) We wanted the maps displayed prominently on our pages because it's the focus of our app. We were able to use Google's api to add pins to the maps with resource data depending on which resource page you're on. To do this all we needed were the latitude, longitude coordinates for the tweets. We decided to use embedded Tweets because then we didn't have to worry about displaying the tweet correctly - Twitter handles it for you. It creates a more polished interface. We needed to insert these from our Angular controllers by looping through the tweets and using the tweet's id.
+
+## Phase II Goals
+
+We'd like to add more embedded media such as images for locations. We'd also like to give the app a more customized design instead of being entirely default Bootstrap. We'll be switching our angular controllers to pull from our flask API and use this to populate our pages instead. We also need to expand the maps to work for many locations.
