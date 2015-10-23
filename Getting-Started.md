@@ -38,7 +38,7 @@ Once the server is created, carry out the following steps:
 
 3. Log out and log back in as the non-root user.
 
-## 3. Configuring the server with apache with python3
+## 3. Configuring the server with apache and python3
 
 [Flask's guide to setting up apache.](http://flask.pocoo.org/docs/0.10/deploying/mod_wsgi/) Unfortunately, Flask doesn't officially support python3 yet, so we had to figure some of this out on our own.
 
