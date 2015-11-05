@@ -15,7 +15,7 @@ Our database consists of three objects: tweets, hashtags, and locations. We've d
 We've defined the objects in our database design as SQLAlchemy models using it's ORM. This abstracts the database interaction for us so we aren't using straight SQL which is prone to user error. SQLAlchemy also handles table creation including automatically creating many-to-many association tables for our tweets to hashtags and hashtags to locations. The models are the only code that directly interact with the database. The ETL interacts with the models to retrieve, update, and inserting rows in the database, and the flask application only retrieves data via the models at this time. In the future, we may add REST actions for also inserting and updating. For detailed information about the SQLAlchemy model designs see [SQLAlchemy Models](Backend-Design#sqlalchemy-models).
 
 ### Flask Application
-For detailed information about the implementation of the Flask Application see [TODO](Backend-Design#sqlalchemy-models).
+Our flask application is essentially separated into two parts: The RESTful API, and the single page application that is the Angular Frontend. For detailed information about the implementation of the individual parts of the Flask Application see below.
 
 ### RESTful Api
 For detailed information about the implementation of the RESTful Api see [RESTful Api](Backend-Design#restful-api).
