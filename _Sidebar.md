@@ -1,6 +1,7 @@
 ##### [Home](Home)
 ##### [Introduction](Introduction)
 ##### [Getting Started](Getting-Started)
+##### [Application Architecture](Application-Architecture)
 ##### [Backend Design](Backend-Design)
 ##### [Data Scraping](Data-Scraping)
 ##### [Frontend Design](Frontend-Design)
