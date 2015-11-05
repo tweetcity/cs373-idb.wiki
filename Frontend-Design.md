@@ -13,6 +13,8 @@ In our angular file, we are able to define routes using the ngRoute module - [An
 
 ## Reorganizing AngularJS for Phase II
 
+## Templates
+
 ## Bootstrap and Navigation
 
 To give the app a consistent look, we included Bootstrap and used the built in classes on our html. We were able to use this to create a static header on the top with our main navigation. We also used the jumbotron style to create the large maps under the header. We have additional navigation as pins in the google maps themselves. For example, the locations page has pins for each location that you can click on to take you to that's location's page. Similarly you can do this on the hashtags and tweets pages. Each of our individual pages also includes links to their related resources with their other data at the top. The main page also displays some current resources (which will be dynamic later) and also links to their general resource page.
