@@ -17,8 +17,8 @@ We've defined the objects in our database design as SQLAlchemy models using it's
 ### Flask Application
 Our flask application is essentially separated into two parts: The RESTful API, and the single page application that is the Angular Frontend. For detailed information about the implementation of the individual parts of the Flask Application see below.
 
-### RESTful Api
-For detailed information about the implementation of the RESTful Api see [RESTful Api](Backend-Design#restful-api).
+### RESTful API
+For detailed information about the implementation of the RESTful API see [RESTful API](Backend-Design#restful-api).
 
 ### Angular Frontend
 For detailed information about the implementation of the Angular Frontend see [Frontend Design](Frontend-Design).
