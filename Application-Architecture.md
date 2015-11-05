@@ -18,4 +18,4 @@ For detailed information about the database design see [Backend Design](Backend-
 
 ### Angular Frontend
 
-## Templates
+### Templates
