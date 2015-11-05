@@ -11,8 +11,9 @@ Here we will talk about how to setup the project and deploy the website on a Rac
 4. Navigate to the project directory: `cd cs373-idb`.
 5. Set-up a python virtual environment with `virtualenv my-venv` followed by `source my-venv/bin/activate`.
 6. Run `pip3 install Flask` to install the flask web framework for Python 3.4.
-7. Run `pip3 install sqlalchemy` to install the flask web framework for Python 3.4.
-8. Run your local server with `python3 app.py` and go to http://127.0.0.1:5000/ to see your app.
+7. Run `pip3 install sqlalchemy` to install SQLAlchemy for Python 3.4.
+8. Run `pip3 install flask-sqlalchemy` to install the flask extension which integrates SQLAlchemy.
+9. Run your local server with `python3 app.py` and go to http://127.0.0.1:5000/ to see your app.
 
 ## 2. Creating a Rackspace server
 
