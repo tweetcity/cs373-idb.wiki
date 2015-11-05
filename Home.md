@@ -3,11 +3,17 @@
 
 
 ### Members:  
-Ka Hei Chan  
-Fahad Khokhar  
-Kevin Roesner  
-Nick Kasprzak  
-Cassie Schwendiman  
+#### Ka Hei Chan  
+<img src="http://tweetcity.me/static/img/kahei.jpg" width="200" alt="Ka Hei Chan">
 
+#### Fahad Khokhar  
+<img src="http://tweetcity.me/static/img/fahad.jpg" width="200" alt="Fahad Khokhar">
 
-![](http://www.cs.utexas.edu/~kc32393/doge.jpg)
+#### Kevin Roesner  
+<img src="http://tweetcity.me/static/img/kevin.jpg" width="200" alt="Kevin Roesner">
+
+#### Nick Kasprzak  
+<img src="http://tweetcity.me/static/img/nick.jpg" width="200" alt="Nick Kasprzak">
+
+#### Cassie Schwendiman
+<img src="http://tweetcity.me/static/img/cassie.jpg" width="200" alt="Cassie Schwendiman">  
