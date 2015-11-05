@@ -6,9 +6,6 @@ The internet has millions of tweets flow around every seconds, but we want to ge
 
 Analyzing Tweets and other social media data is a very trendy things right now. Many PR department and researchers want natural language processing to help them achieve their goal. Some company even starts to hire social media analyst to help their PR and marketing team. But it is hard to utilize information on the internet because there are too many of them. We hope to use this opportunity to gain experience and maybe help others in the future.
 
-# Application Architecture
-
-
 # What are the use cases?
 1. Resume. This project can absolutely be a star in our resume. It requires teamwork, full stack knowledge and many different trendy tools. We will encounter problems and use them as example to show recruiters how good we are in solving coding/collaboration problem.
 
