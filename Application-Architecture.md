@@ -3,6 +3,7 @@
 ![Application Architecture](http://tweetcity.me/static/img/architecture.png)
 
 ### Twitter API
+The Twitter API has resources to pull tweets by location. We are using a predefined set of locations that we want to find information about. Since we only care about tweets that actually have a location, we aren't bothering to pull entire tweet streams. This tweet data includes hashtag data as well which we are able to use to create our hashtag objects. For more information about querying tweets by location, see [Twitters Documentation for the Search API](https://dev.twitter.com/rest/public/search-by-place).
 
 ### ETL
 ETL refers to Extract, Transform and Load. We are implementing this as a script we are using to pull information from the Twitter API and transform it into the schema we've chosen for our database, using our SQLAlchemy models. Then we insert the values into the database via the models so we can access them through the API. Specifically, we are pulling location data, tweet data, and hashtag data and storing it in our database. The ETL only accesses the database through our SQLAlchemy models which handle the actual SQL queries for us automatically. This means our ETL creates instances of the models, populates the data, and saves, or retrieves existing instances of the models and adds additional associations. The ETL script only interacts with the Twitter API and our SQLAlchemy models. For detailed information about the implementation of the ETL see [Data Scraping](Data-Scraping).
