@@ -1,3 +1,7 @@
 * [Home](Home)
 * [Introduction](Introduction)
 * [Getting Started](Getting_Started)
+* [Backend Design](Backend_Design)
+* [Data Scraping](Data_Scraping)
+* [Frontend Design](Frontend_Design)
+* [Tests](Tests)
