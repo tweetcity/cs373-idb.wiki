@@ -3,7 +3,7 @@
 ###UML Diagram
 ![](http://yuml.me/19fd2fbf)
 
-###SQLAlchemy
+# SQLAlchemy Models
 ####Tweets
 The Tweet model stores the content, creator, and metadata of tweets mined from Twitter. 
     
