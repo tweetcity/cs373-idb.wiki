@@ -16,8 +16,8 @@ For detailed information about the SQLAlchemy model designs see [SQLAlchemy Mode
 ### Flask Application
 For detailed information about the implementation of the Flask Application see [TODO](Backend-Design#sqlalchemy-models).
 
-### REST Api
-For detailed information about the implementation of the REST Api see [REST Api](Backend-Design#rest-api).
+### RESTful Api
+For detailed information about the implementation of the RESTful Api see [RESTful Api](Backend-Design#restful-api).
 
 ### Angular Frontend
 For detailed information about the implementation of the Angular Frontend see [Frontend Design](Frontend-Design).
