@@ -38,19 +38,28 @@ Unit tests for our models can be found in [tests.py](https://github.com/tweetcit
   * Add a test location object to the database. Query for the object and confirm the query returns it. Delete the city from the database and query for it again. Confirm that this time nothing is returned.
 
 ### Hashtag-to-Tweet Association table (many to many)
-* writability  
-* readability  
+* writability
+  * Query for all tweets and all hashtags and get the number of each in the database. Create a test tweet object and a test hashtag object. Append the tweet object to the tweets attribute of the hashtag. Add the hashtag to the database. Query the database for the newly added hashtag and the newly added tweet. Confirm that both are returned and that each contains a reference to the other.  
+* readability
+  * Create a test tweet object and a test hashtag object. Append the tweet to the tweets attribute of the hashtag. Add the hashtag object to the database. Query for each object in the database and confirm they were added with the correct attributes. 
 * delete
+  * Add a test hashtag object and a test tweet object to the database. Query for each new object and confirm they were added. Delete the tweet object. Query for each object again and confirm only the tweet was deleted. Delete the hashtag and confirm its successful deletion. Add two new objects to the database again and delete them individually again, this time in reverse order. (This tests to make sure that deleting one does not delete the other because of the list of references). 
 
 ### Hashtag-to-Location Association table (many to many)
-* writability  
-* readability  
+* writability
+  * Query for all locations and all hashtags and get the number of each in the database. Create a test location object and a test hashtag object. Append the hashtag object to the hashtags attribute of the location. Add the location to the database. Query the database for the newly added hashtag and city. Confirm that both are returned and that each contains a reference to the other. 
+* readability
+  * Create a test location object and a test hashtag object. Append the hashtag to the tweets attribute of the location object. Add the location object to the database. Query for each object in the database and confirm they were added with the correct attributes.
 * delete
+  * Add a test hashtag and location object to the database. Query for each new object and confirm they were added. Delete the location object. Query for each object again and confirm only the location was deleted. Delete the hashtag and confirm its successful deletion. Add two new objects to the database again and delete them individually again, this time in reverse order. (This tests to make sure that deleting one does not delete the other because of the list of references). 
 
 ### Tweet-to-Location (one to many)
-* writability  
-* readability  
-* delete  
+* writability
+  * Query for all tweets and locations and get the current number of each in the database. Create a test location object and add it to the database. Query for the location to get its id. Create a new tweet object (using the id of the newly added city). Append the tweet to the locations tweets attribute and confirm it was successful. Query all tweets and locations again and confirm that both objects were successfully added and contain references to each other.
+* readability
+  * Create a new location and location object and append the tweet to the city's tweets attribute. Query for each object and confirm they were added with the correct attributes.
+* delete
+  * Create a test location and tweet object and append the tweet appropriately to the location. Add them to the database. Delete the location and confirm only it was deleted. Then delete the tweet and again confirm. Add two new objects and repeat the process, deleting in reverse order. (This tests to make sure that deleting one does not delete the other because of the list of references). 
 
 # Possible features in the future
 Once we implement the API, we will be adding test cases to check the functionality and robustness of our API calls. Furthermore, we will have test cases that check the front-end part of the website. Our ultimate goal is to run the tests on demand (and execute them on the server) whenever a user visits the tweetcity.me/tests webpage.
