@@ -59,7 +59,10 @@ Unit tests for our models can be found in [tests.py](https://github.com/tweetcit
 * readability
   * Create a new location and location object and append the tweet to the city's tweets attribute. Query for each object and confirm they were added with the correct attributes.
 * delete
-  * Create a test location and tweet object and append the tweet appropriately to the location. Add them to the database. Delete the location and confirm only it was deleted. Then delete the tweet and again confirm. Add two new objects and repeat the process, deleting in reverse order. (This tests to make sure that deleting one does not delete the other because of the list of references). 
+  * Create a test location and tweet object and append the tweet appropriately to the location. Add them to the database. Delete the location and confirm only it was deleted. Then delete the tweet and again confirm. Add two new objects and repeat the process, deleting in reverse order. (This tests to make sure that deleting one does not delete the other because of the list of references).
+
+### API Tests
+The three resources (locations, tweets, hashtags) can be queried for through our API. The tests for each resource are very similar, with one test for each calling the API for all of the objects of that resource (and confirming correct data for a chosen few of the objects) and another test for each calling the API for a single object of that resource (and again confirming that correct data is returned).
 
 # Possible features in the future
-Once we implement the API, we will be adding test cases to check the functionality and robustness of our API calls. Furthermore, we will have test cases that check the front-end part of the website. Our ultimate goal is to run the tests on demand (and execute them on the server) whenever a user visits the tweetcity.me/tests webpage.
+We would like to have test cases that check the front-end part of the website. Our ultimate goal is to run the tests on demand (and execute them on the server) whenever a user visits the tweetcity.me/tests webpage.
