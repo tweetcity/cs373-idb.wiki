@@ -49,10 +49,11 @@ The Hashtag model stores individual, unique hashtags (two hashtags that are iden
 
         tweets = relationship("Tweet", secondary=hashtag_tweet_table, backref="hashtag")
 
-    'id' is the id for hashtag in our database.
-    'text' is the content of the hashtag including the pound sign.
-    'url' links to the unique hashtag url on twitter.
 Hashtag has a many-to-many relationship with both Tweet and Location.
+
+'id' is the id for hashtag in our database.
+'text' is the content of the hashtag including the pound sign.
+'url' links to the unique hashtag url on twitter.
 ####Locations
 The Locations model stores the cities (and with them their states or countries) from which we have gathered individual tweets.
     
@@ -68,7 +69,7 @@ The Locations model stores the cities (and with them their states or countries) 
         tweets = relationship("Tweet", backref="city")
 Location has a many-to-many relationship with Hashtag. It also has a one-to-many relationship with Tweet (one Location to many Tweets).
 
-    'city', 'state', 'country' are the same as the real one.
+'city', 'state', 'country' are the same as the real one.
 # RESTful API
 
 To document our RESTful API we used Apiary. Apiary allows you to create documentation for APIs very easily.
