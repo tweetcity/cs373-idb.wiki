@@ -22,7 +22,7 @@ Scrum is a management and control process that cuts through complexity to focus 
 4. **Make presentation**
    * Estimate Time: 1 hour
    * Assumptions: Since we already have all the content/data we need to include in our presentation, therefore this should not take that long.
-   * Actual Time:
+   * Actual Time: (not completed yet)
    * Average Votes: 0.5
 5. **Create a critique of our own website**
    * Estimate Time: 0.5
@@ -40,10 +40,10 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Actual Time: 1 minute
    * Average Votes: 0.5
 8. **Improve front-end UI to look nicer**
-   * Estimate Time: 
-   * Assumptions:
-   * Actual Time:
-   * Average Votes:
+   * Estimate Time: 4 hours
+   * Assumptions: Integrating the Google Maps API was a little tricky, and designing our favicon required some brainstorming too.
+   * Actual Time: 6 hours
+   * Average Votes: 2
 9. **Update unit tests to API calls to reflect the changes we made** 
    * Estimate Time: 3 hours
    * Assumptions: We thought it would be fairly straightforward to write tests to access and confirm the API. Writing the tests wasn't difficult, but getting them to run through the server proved more challenging than expected.
