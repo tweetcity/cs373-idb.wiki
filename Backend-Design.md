@@ -22,14 +22,20 @@ The Tweet model stores the content, creator, and metadata of tweets mined from T
 	
         # foreign key for one-to-many relationship with Location.
         # backref so locations can access tweets associated with them.
-        location_id = Column(Integer, ForeignKey('location.id'))
-        location = relationship("Location", backref=backref("tweets", lazy='dynamic'))
-'twitter_tweet_id' is the id given by Twitter for a tweet. 'id' is the id for the tweet in our database.
-'location_id' is the id (foreign key) of the Location where the tweet was tweeted. 
+        location_id = Column(Integer)
+        city_id = Column(Integer, ForeignKey("city.id"))
+'id' is the id for the tweet in our database.
+'twitter_tweet_id' is the id given by Twitter for a tweet.
+'text' is the content of the tweet, including unicode for emoji and hashtags.
+'user' is the twitter user name.
+'date_time' is the post time of the tweet.
+'longitude' and 'latitude' are the coordinates of the device that posted this tweet.
+'location_id' is the location id that twitter uses.
+'city_id' is the id (foreign key) of the Location where the tweet was tweeted. 
 	
 Tweet has a many-to-many relationship with Hashtag. It also has a one-to-many relationship with Location (one Location to many Tweets).
 	
-The relationship with Location includes a backref so that Locations have access to tweets associated with them.
+The relationship with Location includes a backref so that Locations have access to tweets associated with them. It is implemented in Location.
 ####Hashtags
 The Hashtag model stores individual, unique hashtags (two hashtags that are identical but different in capitalization are not considered unique). 
     
@@ -41,6 +47,10 @@ The Hashtag model stores individual, unique hashtags (two hashtags that are iden
         url = Column(String(80), unique=True)
 
         tweets = relationship("Tweet", secondary=hashtag_tweet_table, backref="hashtag")
+
+        'id' is the id for hashtag in our database.
+        'text' is the content of the hashtag including the pound sign.
+        'url' links to the unique hashtag url on twitter.
 Hashtag has a many-to-many relationship with both Tweet and Location.
 ####Locations
 The Locations model stores the cities (and with them their states or countries) from which we have gathered individual tweets.
@@ -54,8 +64,10 @@ The Locations model stores the cities (and with them their states or countries) 
         country = Column(String(80))
 
         hashtags = relationship("Hashtag", secondary=hashtag_location_table, backref="city")
+        tweets = relationship("Tweet", backref="city")
 Location has a many-to-many relationship with Hashtag. It also has a one-to-many relationship with Tweet (one Location to many Tweets).
 
+        'city', 'state', 'country' are the same as the real one.
 # RESTful API
 
 To document our RESTful API we used Apiary. Apiary allows you to create documentation for APIs very easily.
