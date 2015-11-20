@@ -25,6 +25,7 @@ The Tweet model stores the content, creator, and metadata of tweets mined from T
         location_id = Column(Integer)
         city_id = Column(Integer, ForeignKey("city.id"))
 'id' is the id for the tweet in our database.
+
 'twitter_tweet_id' is the id given by Twitter for a tweet.
 'text' is the content of the tweet, including unicode for emoji and hashtags.
 'user' is the twitter user name.
