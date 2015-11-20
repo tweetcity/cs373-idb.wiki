@@ -20,8 +20,8 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Actual Time: 5 hours
    * Average Votes:
 4. **Make presentation**
-   * Estimate Time: 
-   * Assumptions:
+   * Estimate Time: 2 hours
+   * Assumptions: Since we already have all the content/data we need to include in our presentation, therefore this should not take that long.
    * Actual Time:
    * Average Votes:
 5. **Create a critique of our own website**
