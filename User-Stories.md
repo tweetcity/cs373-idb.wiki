@@ -16,7 +16,7 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Average Votes:
 3. **Scrape tweets from Japan** 
    * Estimate Time: 3 hours
-   * Assumptions: We had based this assumption over the initial scraping we had to do to fetch all the tweets and populate our database. The reason why I took it longer than expected was that we were getting multiple inappropriate (adult) tweets, and had to filter them out to maintain a safe-for-work environment. 
+   * Assumptions: We had based this assumption off the initial scraping we had to do to fetch all the tweets and populate our database. The reason why I took it longer than expected was that we were getting multiple inappropriate (adult) tweets, and had to filter them out to maintain a safe-for-work environment. 
    * Actual Time: 5 hours
    * Average Votes:
 4. **Make presentation**
