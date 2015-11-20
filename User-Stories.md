@@ -11,7 +11,7 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Average Votes: 5
 2. **Implement other group's API within the web-application**
    * Estimate Time: 5 hours
-   * Assumptions: My initial understanding was to fetch the anime show's name and plug it in our search API, but it ended up taking a lot longer because their database was too small (as it was missing even the most popular of shows -- the more obscure shows resulted in far lesser tweets in our search) and their search algorithm was case sensitive, so that also led to getting a lot of empty search results.
+   * Assumptions: Our initial understanding was to fetch the anime show's name and plug it in our search API, but it ended up taking a lot longer because their database was too small (as it was missing even the most popular of shows -- the more obscure shows resulted in far lesser tweets in our search) and their search algorithm was case sensitive, so that also led to getting a lot of empty search results.
    * Actual Time: 15 hours
    * Average Votes:
 3. **Scrape tweets from Japan** 
