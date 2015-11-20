@@ -110,6 +110,6 @@ You can get all locations or just an individual one.
 At first we use Flask_Whooshalchemy, but it's not compatible with python3 and not compatible with our server. We tried to get it work in python3 and it works, but it never works on our server (sudo access related issue).
 
 Currently, the search will do the following:  
-1. Uses animedb.me/search/<search_query> to search in their database.
-2. Compare the return animes name, if the whole search query is in that name, then it is a match
+1. Uses animedb.me/search/<search_query> to search in their database.  
+2. Compare the return animes name, if the whole search query is in that name, then it is a match.  
 3. Use all the matches to do a full text search in our database, return the and & or tweets results.
