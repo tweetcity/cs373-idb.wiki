@@ -5,19 +5,19 @@ Scrum is a management and control process that cuts through complexity to focus 
 #PlanIT Poker
 
 1. **Implement search function**
-   * Estimate Time: 
+   * Estimate Time: 15 hours
    * Assumptions: We used this [guide](http://blog.miguelgrinberg.com/post/the-flask-mega-tutorial-part-x-full-text-search) to help us implement the search. 
-   * Actual Time:
-   * Average Votes:
+   * Actual Time: 15 hours
+   * Average Votes: 5
 2. **Implement other group's API within the web-application**
-   * Estimate Time: 5
+   * Estimate Time: 5 hours
    * Assumptions:
-   * Actual Time: 15
+   * Actual Time: 15 hours
    * Average Votes:
 3. **Scrape tweets from Japan** 
-   * Estimate Time: 
-   * Assumptions:
-   * Actual Time:
+   * Estimate Time: 3 hours
+   * Assumptions: We had based this assumption over the initial scraping we had to do to fetch all the tweets and populate our database. The reason why I took it longer than expected was that we were getting multiple inappropriate (adult) tweets, and had to filter them out to maintain a safe-for-work environment. 
+   * Actual Time: 5 hours
    * Average Votes:
 4. **Make presentation**
    * Estimate Time: 
