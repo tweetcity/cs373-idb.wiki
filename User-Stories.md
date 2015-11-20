@@ -45,9 +45,9 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Actual Time:
    * Average Votes:
 9. **Update unit tests to API calls to reflect the changes we made** 
-   * Estimate Time: 
-   * Assumptions:
-   * Actual Time:
+   * Estimate Time: 3 hours
+   * Assumptions: We thought it would be fairly straightforward to write tests to access and confirm the API. Writing the tests wasn't difficult, but getting them to run through the server proved more challenging than expected.
+   * Actual Time: 4 hours
    * Average Votes:
 10. **Speed up api calls with pagination**
    * Estimate Time: 5 minutes
