@@ -34,4 +34,24 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Assumptions:
    * Actual Time:
    * Average Votes:
-7.  
+7. **Fix longitude and latitude error in database file**
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+8. **Improve front-end UI to look nicer**
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+9. **Update unit tests to API calls to reflect the changes we made** 
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+10. ** **
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+ 
