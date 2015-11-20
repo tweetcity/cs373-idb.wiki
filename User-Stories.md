@@ -10,9 +10,9 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Actual Time:
    * Average Votes:
 2. **Implement other group's API within the web-application**
-   * Estimate Time: 
+   * Estimate Time: 5
    * Assumptions:
-   * Actual Time:
+   * Actual Time: 15
    * Average Votes:
 3. **Scrape tweets from Japan** 
    * Estimate Time: 
@@ -24,3 +24,14 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Assumptions:
    * Actual Time:
    * Average Votes:
+5. **Create a critique of our own website**
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+6. **Create a critique of another group's website**
+   * Estimate Time: 
+   * Assumptions:
+   * Actual Time:
+   * Average Votes:
+7.  
