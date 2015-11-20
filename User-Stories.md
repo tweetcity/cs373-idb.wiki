@@ -30,11 +30,11 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Actual Time:
    * Average Votes:
 6. **Create a critique of another group's website**
-   * Estimate Time: 
-   * Assumptions:
-   * Actual Time:
+   * Estimate Time: 1 hour
+   * Assumptions: Since we had already seen their website in the previous phases, we had some idea of how it was implemented and what was good and bad about it.
+   * Actual Time: 3 hours
    * Average Votes:
-7. **Fix longitude and latitude error in database file**
+7. **Fix longitude and latitude error in front end**
    * Estimate Time: 
    * Assumptions:
    * Actual Time:
