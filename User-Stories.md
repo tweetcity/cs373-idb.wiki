@@ -48,7 +48,7 @@ Scrum is a management and control process that cuts through complexity to focus 
    * Estimate Time: 3 hours
    * Assumptions: We thought it would be fairly straightforward to write tests to access and confirm the API. Writing the tests wasn't difficult, but getting them to run through the server proved more challenging than expected.
    * Actual Time: 4 hours
-   * Average Votes:
+   * Average Votes: 3
 10. **Speed up api calls with pagination**
    * Estimate Time: 5 minutes
    * Assumptions: We believed it would be somewhat trivial to implement as it just needed an addition of a flag that specified how many posts we needed at a time.
