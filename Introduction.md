@@ -1,7 +1,8 @@
 # What is the problem?  
-The internet has millions of tweets flow around every seconds, but we want to get some customized and useful data from this tweets ocean. One of the problem is that Twitter has an API that requires authentication, which creates extra barrier for us to achieve our goal. Also since there are new tweets coming out every moments, we are actually mining non-static data here, which require extra caution to parse data.
+Analyzing Tweets and other social media data is a very trendy things right now. Companies which care about public relations want to know how their customers think. Researchers want to use natural language processing to analyze online content better. Some company even starts to hire social media analyst to help their PR and marketing team (no, social media analyst != reading Facebook all day). But it is difficult for users to utilize information on the internet because there are too many data. We hope to use this opportunity to gain experience and maybe help others in the future.
 
-Analyzing Tweets and other social media data is a very trendy things right now. Many PR department and researchers want natural language processing to help them achieve their goal. Some company even starts to hire social media analyst to help their PR and marketing team. But it is hard to utilize information on the internet because there are too many of them. We hope to use this opportunity to gain experience and maybe help others in the future.
+The internet has millions of tweets flow around every seconds, but we want to get some customized and useful data from this tweets ocean. It is not easy, one of the problem is that Twitter has an API that requires authentication, which creates extra barrier for us to achieve our goal. Also since there are new tweets coming out every moments, we are actually mining non-static data here, which require extra caution to parse data. Users may input loose-style content and it may break the database.
+
 
 # What are the use cases?
 1. Users don't need to go to twitter.com to find tweet, so it doesn't have to risk being tracked.
